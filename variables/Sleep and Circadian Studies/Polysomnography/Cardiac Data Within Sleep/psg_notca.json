@@ -3,8 +3,8 @@
   "display_name": "Number of tachycardia per minute during sleep",
   "description": "",
   "type": "integer",
-  "units": "beats per minute (bpm)",
+  "units": "number of events",
   "labels": [
-    "pmnnumta_sp_f1t1"
+    "ttlnumta_sp_f1t1"
   ]
 }

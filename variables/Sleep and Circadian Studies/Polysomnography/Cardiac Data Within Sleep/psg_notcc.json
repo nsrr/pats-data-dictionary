@@ -3,8 +3,8 @@
   "display_name": "Number of tachycardia per minute related to central apnea during sleep",
   "description": "",
   "type": "integer",
-  "units": "beats per minute (bpm)",
+  "units": "number of events",
   "labels": [
-    "pmnnumta_ca0u_f1t1"
+    "ttlnumta_ca0u_f1t1"
   ]
 }

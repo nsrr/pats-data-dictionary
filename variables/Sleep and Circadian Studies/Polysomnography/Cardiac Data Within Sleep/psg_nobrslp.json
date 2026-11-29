@@ -3,8 +3,8 @@
   "display_name": "Number of bradycardia per minute during sleep",
   "description": "",
   "type": "integer",
-  "units": "beats per minute (bpm)",
+  "units": "number of events",
   "labels": [
-    "pmnnumbr_sp_f1t1"
+    "ttlnumbr_sp_f1t1"
   ]
 }
