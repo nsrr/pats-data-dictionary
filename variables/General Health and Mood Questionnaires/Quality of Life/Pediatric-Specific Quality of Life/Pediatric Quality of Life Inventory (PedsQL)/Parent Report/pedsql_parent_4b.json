@@ -1,7 +1,7 @@
 {
   "id": "pedsql_parent_4b",
   "display_name": "Parent Proxy-Report: 4b. Missing school/daycare because of not feeling well/Forgetting things",
-  "description": "Item from Pediatric Quality of Life Inventory. [Varni, Seid, and Rode 1999 (PubMed ID: 10024117)](https://www.ncbi.nlm.nih.gov/pubmed/10024117/)<br><br> [Search for all PedsQL variables within this dataset](https://sleepdata.org/datasets/pats/variables?search=pedsql)",
+  "description": "Item from Pediatric Quality of Life Inventory. [Varni, Seid, and Rode 1999 (PubMed ID: 10024117)](https://www.ncbi.nlm.nih.gov/pubmed/10024117/)<br><br>Note, 4b refers to 'Missing school/daycare because of not feeling well' in the age 2-4 form and 'Forgetting things' in the age 5-7 form.<br><br>[Search for all PedsQL variables within this dataset](https://sleepdata.org/datasets/pats/variables?search=pedsql)",
   "type": "choices",
   "domain": "never_almost_always",
   "labels": [

@@ -5,6 +5,6 @@
   "type": "integer",
   "units": "beats per minute (bpm)",
   "labels": [
-    "maxlvlhr_snsopb_f1t1"
+    "maxlvlhr_srsopb_f1t1"
   ]
 }

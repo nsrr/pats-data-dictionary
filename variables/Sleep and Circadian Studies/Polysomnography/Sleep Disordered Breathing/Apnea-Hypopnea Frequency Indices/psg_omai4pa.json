@@ -6,6 +6,6 @@
   "units": "number of events per hour",
   "calculation": "60*(oarba4 + oaroa4 + oanba4 + oanoa4 + marbpa + maropa + manrbpa + manropa)/slpprdp",
   "labels": [
-    "omai_pb_oa4rma4r_f1t1"
+    "omai_oa4rma4r_f1t1"
   ]
 }
